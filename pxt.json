@@ -1,0 +1,27 @@
+{
+    "name": "Fishing boat",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "arcade-cabinet": "github:LeikGames/arcade-makecode-api#v0.1.0"
+    },
+    "files": [
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.1.32",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj",
+    "languageRestriction": "javascript-only"
+}
