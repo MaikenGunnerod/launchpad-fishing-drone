@@ -4,6 +4,10 @@ Du spiller som en undervannsdrone som skal rense havet for søppel.
 Reinene som faller fra båtene må plukkes opp før de treffer havbunn eller fiskene. (-1 liv hvis ikke)
 Ikke treff fiskene. Ellers (-1 liv hvis ikke)
 Plukk opp søppelet som flyter i vannet også. (hvis ikke kommer det en konvekvens, evt. en bonus hvis man tar de)
+
+Spillet er ikke ferdig. Konseptet kan også endres.
+
+Det andre spillet - Floppy Fish - er "ferdig", men små endringer kan gjøres
 */
 
 namespace userconfig {
