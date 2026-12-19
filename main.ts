@@ -1,3 +1,11 @@
+/*
+Ide:
+Du spiller som en undervannsdrone som skal rense havet for søppel.
+Reinene som faller fra båtene må plukkes opp før de treffer havbunn eller fiskene. (-1 liv hvis ikke)
+Ikke treff fiskene. Ellers (-1 liv hvis ikke)
+Plukk opp søppelet som flyter i vannet også. (hvis ikke kommer det en konvekvens, evt. en bonus hvis man tar de)
+*/
+
 namespace userconfig {
     export const ARCADE_SCREEN_WIDTH = 320;
     export const ARCADE_SCREEN_HEIGHT = 240;
